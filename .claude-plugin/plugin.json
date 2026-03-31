@@ -1,0 +1,9 @@
+{
+  "name": "msv-time-audit",
+  "version": "0.1.0",
+  "description": "Weekly time audit for Main Sequence team members. Pulls Google Calendar, Gmail, and Tana data, classifies time by Firm/Portfolio/Dealflow/Fundraising/Ecosystem using PitchBook-verified portfolio companies, and produces branded visual reports.",
+  "author": {
+    "name": "Main Sequence"
+  },
+  "keywords": ["time-tracking", "analytics", "msv", "portfolio"]
+}
